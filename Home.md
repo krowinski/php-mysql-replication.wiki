@@ -13,8 +13,5 @@ Also if script crashes you need to save from time to time position form binlog (
 4. ### I have a problem ? you script is missing something ! I have found a bug !
  Create an [issue](https://github.com/krowinski/php-mysql-replication/issues) I will try to workon it in my free time :)
 
-5. ### I lov your work I will give money$$$
- Contact me ;)
-
-6. ### How much its give overhead to mysql server ?
+5. ### How much its give overhead to mysql server ?
  It work like other mysql in slave mode and its giving same overhead.
